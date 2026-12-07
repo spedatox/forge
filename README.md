@@ -1,7 +1,6 @@
 <p align="center">  
   <img src="forge.png" alt="Forge logo" width="200" height="200">
   <br>
-  <sub><i>In memory of Peter Cullen.</i></sub>
 </p>
   
 <h1 align="center">F.O.R.G.E.</h1>  
